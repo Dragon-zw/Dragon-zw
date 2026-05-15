@@ -1,18 +1,18 @@
 #!/bin/bash
 
-#shell script to calculate simple interest
+# Shell script to calculate simple interest
 
-echo "Enter the Principal amount: "
-read principal
+read -p "Enter the principal amount: " principal
+read -p "Enter the rate of interest (%): " roi
+read -p "Enter the time (years): " time
 
-echo "Enter the Rate of interest: "
-read roi
+if [[ ! $principal =~ ^[0-9]+([.][0-9]+)?$ || ! $roi =~ ^[0-9]+([.][0-9]+)?$ || ! $time =~ ^[0-9]+([.][0-9]+)?$ ]]; then
+  echo "Please enter valid numeric values."
+  exit 1
+fi
 
-echo "Enter the time: "
-read time
+simple_interest=$(awk "BEGIN {printf \"%.2f\", $principal * $roi * $time / 100}")
+amount=$(awk "BEGIN {printf \"%.2f\", $principal + $simple_interest}")
 
-simple_interest=$(expr $principal \* $roi \* $time / 100 )
-echo "Simple Interest is: " $simple_interest
-
-amount=$(expr $simple_interest + $principal)
-echo "Amount is: "$amount
+echo "Simple Interest is: $simple_interest"
+echo "Amount is: $amount"
