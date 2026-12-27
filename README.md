@@ -37,13 +37,6 @@
 
 ![](https://github.com/Dragon-zw/Dragon-zw/blob/output/github-contribution-grid-snake.svg)
 
-### 個人社區
-
-- 🌏 [CSDN @ Dark_Ice_](https://kube-ice.blog.csdn.net/?type=blog)
-- 🌏 [知乎 @ dragon豬](https://www.zhihu.com/people/zhi-wei-90-79)
-- 🌏 [BiliBili @ 魔教克格勃](https://space.bilibili.com/35553979?spm_id_from=333.1007.0.0)
-- 🌏 [GitHub @ Dragon-zw](https://github.com/Dragon-zw)
-
 <div align="center">
   <summary>Trophy: Github Profile Trophy</summary>
   <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Dragon-zw" alt="GitHub Trophy" /></a>
