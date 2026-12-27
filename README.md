@@ -36,10 +36,3 @@
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dragon-zw" alt="GitHub Streak Stats">
 
 ![](https://github.com/Dragon-zw/Dragon-zw/blob/output/github-contribution-grid-snake.svg)
-
-<div align="center">
-  <summary>Trophy: Github Profile Trophy</summary>
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Dragon-zw" alt="GitHub Trophy" /></a>
-</div>
-
-![](assets/Bottom_down.svg)
